@@ -1,0 +1,208 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akshat Palak — CV</title>
+  <style>
+    :root{--accent:#0b6efd;--muted:#6b7280;--bg:#f6f7fb;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Roboto,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+    .container{max-width:960px;margin:32px auto;padding:24px}
+    .card{background:var(--card);border-radius:12px;padding:28px;box-shadow:0 6px 18px rgba(15,23,42,0.08)}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:26px}
+    .sub{color:var(--muted);font-size:14px}
+    .two-col{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:20px}
+    section h2{margin:0 0 12px 0;font-size:16px;color:#0f172a}
+    .small{color:var(--muted);font-size:13px}
+    ul{margin:8px 0 16px 18px}
+    .skill-pill{display:inline-block;background:#eef2ff;color:#1e3a8a;padding:6px 10px;border-radius:999px;font-size:13px;margin:6px 6px 0 0}
+    .meta{display:flex;gap:12px;flex-wrap:wrap}
+    .section-card{background:#fbfdff;border-radius:10px;padding:16px;margin-bottom:14px}
+    .job{margin-bottom:12px}
+    .job h3{margin:0;font-size:15px}
+    .job .meta{font-size:13px;color:var(--muted)}
+    .right-column .box{margin-bottom:14px}
+    .print-hide{display:inline-block}
+    @media (max-width:880px){.two-col{grid-template-columns:1fr;}.print-hide{display:none}}
+    .actions{display:flex;gap:10px;margin-top:18px}
+    .btn{padding:10px 12px;border-radius:8px;border:0;cursor:pointer}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{background:transparent;border:1px solid #e6e9ef}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    /* print tweaks */
+    @media print{body{background:#fff} .container{box-shadow:none} .print-hide{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">AP</div>
+        <div style="flex:1">
+          <h1>Akshat Palak</h1>
+          <div class="sub">MBA (Class of 2026) — B.Tech (ECE), VIT Vellore, 2020</div>
+          <div class="meta" style="margin-top:8px">
+            <div class="small">Location: India</div>
+            <div class="small">(Add contact: email | phone | LinkedIn)</div>
+          </div>
+        </div>
+        <div class="print-hide">
+          <div class="actions">
+            <button class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+            <button class="btn btn-ghost" onclick="downloadHTML()">Download .html</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="two-col">
+        <main>
+          <section>
+            <h2>Professional Summary</h2>
+            <div class="small">Financial associate with experience across Asset &amp; Wealth Management and Global Markets at Goldman Sachs. Strong background in automation, client reporting, data engineering (Alteryx, Python), and AI strategy. Proven record of driving efficiency, delivering client analytics, and leading cross-functional initiatives.</div>
+          </section>
+
+          <section>
+            <h2>Work Experience</h2>
+
+            <div class="job section-card">
+              <h3>Financial Associate — Asset Wealth Management (Goldman Sachs)</h3>
+              <div class="meta">Mar 2022 — Apr 2024</div>
+              <ul>
+                <li>Led onboarding of 20+ Fortune 500 U.S. clients ($600M+ AUM) onto investment metric tools.</li>
+                <li>Prepared portfolio performance analytics &amp; reporting for 25+ institutional &amp; HNWI clients in Pension Funds segment.</li>
+                <li>Delivered IRR reporting for 5+ clients (each $1B+ AUM) to enhance private investments transparency.</li>
+                <li>Improved quarterly client reporting efficiency by ~40% via automation.</li>
+                <li>Partnered with consultants &amp; PMs to enhance client pitch and performance decks.</li>
+              </ul>
+            </div>
+
+            <div class="job section-card">
+              <h3>Senior Business Intelligence Analyst — Global Markets (Goldman Sachs)</h3>
+              <div class="meta">Jul 2020 — Mar 2022</div>
+              <ul>
+                <li>Implemented SecDB-GMI automation project to increase 1 FTE daily efficiency by ~50%.</li>
+                <li>Designed data-processing model using Alteryx and Tableau for AWS call logs; presented insights to MDs.</li>
+                <li>Performed $100k+ NPV trades recon &amp; filing as 2nd line of defence to mitigate risk.</li>
+                <li>Received division-wide recognition for automation &amp; visualization work.</li>
+              </ul>
+            </div>
+
+          </section>
+
+          <section>
+            <h2>Internships</h2>
+
+            <div class="job section-card">
+              <h3>Corporate Strategy — AI Team (Tata Communications)</h3>
+              <div class="meta">Apr 2025 — Jun 2025</div>
+              <ul>
+                <li>Evaluated AI adoption challenges across PoC → Production → Scaling; proposed enablers and roadmap for BFSI.</li>
+                <li>Designed AI chatbot on Voiceflow and a YouTube sentiment-analysis agent on Langflow.</li>
+              </ul>
+            </div>
+
+            <div class="job section-card">
+              <h3>Global Markets — Goldman Sachs (Intern)</h3>
+              <div class="meta">Jan 2020 — Jul 2020</div>
+              <ul>
+                <li>Automated 108 global holiday calendars using Python &amp; Alteryx; saved ~384 hours across 4 regions.</li>
+                <li>Worked with brokers, clients and traders to ensure authentic trade bookings.</li>
+              </ul>
+            </div>
+
+            <div class="job section-card">
+              <h3>Electronics &amp; Instrumentation — Indira Gandhi Atomic Research Centre</h3>
+              <div class="meta">May 2019 — Jun 2019</div>
+              <ul>
+                <li>Built a calibration model using FPGA resources; received appreciation from Embedded Systems division head.</li>
+              </ul>
+            </div>
+
+          </section>
+
+          <section>
+            <h2>Achievements &amp; Highlights</h2>
+            <ul>
+              <li>Qualified in R3: top 38 teams out of 2500 in Ashok Leyland case competition.</li>
+              <li>Fast-tracked promotion to Senior Analyst then Associate at Goldman Sachs.</li>
+              <li>Awarded PPO from Goldman Sachs after a 5-month internship in Global Markets.</li>
+              <li>97% in Goldman Sachs Data School certification; 99% in SQL for Data Science (Coursera).</li>
+              <li>Merit scholarship INR 2 Lakh (VITEEE rank 5916) and international rank 46 in Science Olympiad (2012).</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>Publications &amp; Certifications</h2>
+            <ul>
+              <li>CFA Level I candidate.</li>
+              <li>Alteryx Designer Core certification; multiple Goldman Sachs University courses (Derivatives, Investment Management).</li>
+              <li>Research paper: "DC Motor Speed Control", Int. Journal of Innovative Technology, Vol-8, Issue-6.</li>
+            </ul>
+          </section>
+
+        </main>
+
+        <aside class="right-column">
+          <div class="box section-card">
+            <h2>Education</h2>
+            <div style="font-weight:600">MBA — BITS School of Management (BITSoM)</div>
+            <div class="small">Class of 2026 — Pursuing</div>
+            <div style="height:10px"></div>
+            <div style="font-weight:600">B.Tech (ECE) — VIT University, Vellore</div>
+            <div class="small">2020 • CGPA: 9.1/10 • Grade A/A+ in ~80% courses</div>
+            <div style="height:10px"></div>
+            <div style="font-weight:600">ISC / ICSE — St. Xavier's School, Bokaro</div>
+            <div class="small">2015 (ISC: 88%), 2013 (ICSE: 86%)</div>
+          </div>
+
+          <div class="box section-card">
+            <h2>Skills &amp; Tools</h2>
+            <div>
+              <span class="skill-pill">Alteryx</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Tableau</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">SecDB / GMI</span>
+              <span class="skill-pill">Voiceflow / Langflow</span>
+            </div>
+          </div>
+
+          <div class="box section-card">
+            <h2>Positions of Responsibility</h2>
+            <ul>
+              <li>Finance Club — created sell-side report using Alpha IQ; conducted interviews (2025 / 2024)</li>
+              <li>Asset Wealth Management — trained 6 members across India &amp; USA; created client database of 100+ docs (2024)</li>
+              <li>Global Markets — Led AWS Call Logs Data Analysis RCSA project; ran BI session for 100+ joiners (2021)</li>
+            </ul>
+          </div>
+
+          <div class="box section-card">
+            <h2>Extracurricular</h2>
+            <ul>
+              <li>MVP — Asset Management Division sports league (Goldman Sachs, 2023)</li>
+              <li>Red Cross — blood donation drives &amp; health awareness (2019)</li>
+              <li>Zonal football player &amp; javelin winner (2014)</li>
+            </ul>
+          </div>
+
+        </aside>
+      </div>
+
+      <footer>
+        <div class="small">Want edits (color, layout, add contact links, or export to PDF)? Tell me what to change.</div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function downloadHTML(){
+      const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Akshat_Palak_CV.html'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    }
+  </script>
+
+
+</body></html>
